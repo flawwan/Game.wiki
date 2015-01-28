@@ -2,7 +2,7 @@
 
 ## Hur skapar man ett spel?
 1. Klistra in detta i phpmyadmin ****SQL****
-```mysql
+```sql
 CREATE TABLE IF NOT EXISTS `players` (
 `id` int(11) NOT NULL,
   `player` char(128) NOT NULL,
