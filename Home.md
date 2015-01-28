@@ -1,7 +1,7 @@
 # Välkommen
 
 ## Hur skapar man ett spel?
-1. Klistra in detta i phpmyadmin ****SQL
+1. Klistra in detta i phpmyadmin ****SQL****
 ```mysql
 -- phpMyAdmin SQL Dump
 -- version 4.2.7.1
