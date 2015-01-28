@@ -1,7 +1,7 @@
 # Välkommen
 
-## Hur skapar man ett spel?
-1. Klistra in detta i phpmyadmin ****SQL****
+## Hur lägger man till databaserna som behövs?
+Klistra in detta i phpmyadmin ****SQL****
 ```sql
 CREATE TABLE IF NOT EXISTS `players` (
 `id` int(11) NOT NULL,
@@ -21,7 +21,8 @@ CREATE TABLE IF NOT EXISTS `matches` (
 
 ```
 
-2. Skapa en fil som heter `server.php` som kommer att hantera anslutningen mellan servern och din spelserver.
+## Vilka filer behövs för att det ska fungera?
+Skapa en fil som heter `server.php` som kommer att hantera anslutningen mellan servern och din spelserver.
 ```php
 <?php 
 DEFINE('GAME_KEY', 'My Super Secret Key');
