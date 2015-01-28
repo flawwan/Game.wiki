@@ -5,11 +5,14 @@
 ```php
 <?php 
 DEFINE('GAME_KEY', 'My Super Secret Key');
-//Databasanslutning
+//Databasanslutning $db = ....
 //Kontrollera om det är servern som skickat förfrågan.
 if (isset($_POST['token']) && $_POST['token'] === GAME_KEY){
     //Nu vet vi att servern har skickat förfrågan samt att vi nu måste lägga till spelarna i vår databas.
     $players = isset($_POST['players']) && is_array($_POST['players']) ? $_POST['players']: null;
+    foreach($players as $player){
+        //lägg till spelarna i databasen
+    }
 }
 
 
