@@ -21,7 +21,6 @@ CREATE TABLE IF NOT EXISTS `matches` (
 
 ```
 
-
 2. Skapa en fil som heter `server.php` som kommer att hantera anslutningen mellan servern och din spelserver.
 ```php
 <?php 
@@ -35,12 +34,6 @@ if (isset($_POST['token']) && $_POST['token'] === GAME_KEY){
         //lägg till spelarna i databasen
     }
 }
-
-
-
-
-
-
 ```
 
 
