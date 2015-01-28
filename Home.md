@@ -1,6 +1,6 @@
 # Välkommen
 
-## Hur lägger man till databaserna som behövs?
+## mysql Tabeller
 Klistra in detta i phpmyadmin ****SQL****
 ```sql
 CREATE TABLE IF NOT EXISTS `players` (
@@ -21,7 +21,7 @@ CREATE TABLE IF NOT EXISTS `matches` (
 
 ```
 
-## Vilka filer behövs för att det ska fungera?
+## Serveranslutning
 Skapa en fil som heter `server.php` som kommer att hantera anslutningen mellan servern och din spelserver.
 ```php
 <?php 
