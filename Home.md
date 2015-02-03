@@ -19,6 +19,7 @@ CREATE TABLE IF NOT EXISTS `matches` (
   `match_id` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
 
+ALTER TABLE `matches` CHANGE `match_id` `match_id` INT(11) NOT NULL AUTO_INCREMENT;
 ```
 
 ## Serveranslutning
